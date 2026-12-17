@@ -63,17 +63,4 @@ Ask me about Python, SQL, Power BI, Excel, Splunk, Figma, HTML and CSS.
 
 ---
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jesse-cloud515&show_icons=true&hide_border=true" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jesse-cloud515&layout=compact&hide_border=true" alt="Top languages" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jesse-cloud515&hide_border=true" alt="GitHub streak"/>
-</p>
-
----
-
 <p align="center"><i>"Whatever's worth doing is worth doing well."</i></p>
